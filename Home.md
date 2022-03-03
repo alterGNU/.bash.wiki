@@ -3,7 +3,7 @@
 # TOC - dossier : $BASH_DIR/
 Ce dossier regroupant l'ensemble de mes configurations personnelles du shell bash contient :
 
-## **BDF** ~ _**B**ash **D**ot**F**iles_ : fichiers de configuration de bash :
+## [**BDF** ~ _**B**ash **D**ot**F**iles_](https://github.com/alterGNU/.bash/wiki/Les-bash_DotFiles) : fichiers de configuration de bash :
 - `bash_profile` : **BDF** chargé à chaque session interactive loguée (bash source bash\_login).
 - `bashrc` : **BDF** chargé à chaque session interactive non-loguée.
 - `bash_logout` : **BDF** chargé à chaque fermeture de session bash loguée.
