@@ -5,7 +5,7 @@ Ce dossier regroupant l'ensemble de mes configurations personnelles du shell bas
 
 ##### [**BDF** ~ _**B**ash **D**ot**F**iles_](https://github.com/alterGNU/.bash/wiki/Les-bash_DotFiles) : fichiers de configuration de bash :
 - [bash_profile](https://github.com/alterGNU/.bash/wiki/Les-bash_DotFiles#le-fichier-bash_profile-interactive-loging-shelllink-ds-le-home) : **BDF** chargé à chaque session interactive loguée (bash source bash\_login).
-- `bashrc` : **BDF** chargé à chaque session interactive non-loguée.
+- [bashrc](https://github.com/alterGNU/.bash/wiki/Les-bash_DotFiles#le-fichier-bashrc) : **BDF** chargé à chaque session interactive non-loguée.
 - `bash_logout` : **BDF** chargé à chaque fermeture de session bash loguée.
 
 ##### Scripts d'installation/desinstallation :
