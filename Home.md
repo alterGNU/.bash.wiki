@@ -3,10 +3,12 @@
 #### TOC - dossier : $BASH_DIR/
 Ce dossier regroupant l'ensemble de mes configurations personnelles du shell bash contient :
 
-##### [**BDF** ~ _**B**ash **D**ot**F**iles_](https://github.com/alterGNU/.bash/wiki/Les-bash_DotFiles) : fichiers de configuration de bash :
-- [bash_profile](https://github.com/alterGNU/.bash/wiki/Les-bash_DotFiles#le-fichier-bash_profile-interactive-loging-shelllink-ds-le-home) : **BDF** chargé à chaque session interactive loguée (bash source bash\_login).
-- [bashrc](https://github.com/alterGNU/.bash/wiki/Les-bash_DotFiles#le-fichier-bashrc) : **BDF** chargé à chaque session interactive non-loguée.
-- `bash_logout` : **BDF** chargé à chaque fermeture de session bash loguée.
+##### [**BDF** ~ _**B**ash **D**ot**F**iles_](https://github.com/alterGNU/.bash/wiki/1.-Les-bash_DotFiles#les-fichiers--bash_dotfiles) : fichiers de configuration de bash :
+- [bash_profile](https://github.com/alterGNU/.bash/wiki/1.-Les-bash_DotFiles#le-fichier-bash_profile) : **BDF** chargé à chaque session interactive loguée (bash source bash\_login).
+- [bashrc](https://github.com/alterGNU/.bash/wiki/1.-Les-bash_DotFiles#le-fichier-bashrc-) : **BDF** chargé à chaque session interactive non-loguée.
+- [aliases](https://github.com/alterGNU/.bash/wiki/1.-Les-bash_DotFiles#le-fichier-aliases-) : **BDF** contenant l'ensemble des aliases (séparé du bashrc pour plus de lisibilité)
+- [bash_logout](https://github.com/alterGNU/.bash/wiki/1.-Les-bash_DotFiles#bash_logout-): **BDF** chargé à chaque fermeture de session bash loguée.
+- [history](https://github.com/alterGNU/.bash/wiki/1.-Les-bash_DotFiles#bash_logout-): **BDF** contenant l'historique des commandes de bash tappées par l'utilisateur
 
 ##### Scripts d'installation/desinstallation :
 - `bash.sh` : script d'installation des **BDF**
