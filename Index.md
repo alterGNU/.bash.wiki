@@ -13,7 +13,8 @@ Ce dossier regroupant l'ensemble de mes configurations personnelles du shell bas
 - [bash.sh](https://github.com/alterGNU/.bash/wiki/2.-Fonctionnement-des-SCRIPTS#installsh) : script d'installation des **BDF**
 - [restore_bash.sh](https://github.com/alterGNU/.bash/wiki/2.-Fonctionnement-des-SCRIPTS#restore_bashsh) : script permettant de remettre à l'état initial (avant installation) l'ensemble des **BDF**
 
-## **shell-function** : collection fonctions perso. du dossier /bin/:
+## [shell-function-collection](https://github.com/alterGNU/.bash/wiki/3.-Fonctions-et-Commandes-BASH#3-fonctions-et-commandes-bash)
+Collection de commandes se trouvant dans le dossier /bin/:
 - [ce](https://github.com/alterGNU/.bash/wiki/3.-Fonctions-et-Commandes-BASH/_edit#-ce) : Compile et Execute codes-source/scripts pour les langages:[C,Python,PythonCheckio,Java,bash]
 - [check_git](https://github.com/alterGNU/.bash/wiki/3.-Fonctions-et-Commandes-BASH/_edit#-check_git) : vérifie qu'un dossier est bien dans l'arborescence d'un dépôt git local
 - [checkioWeb](https://github.com/alterGNU/.bash/wiki/3.-Fonctions-et-Commandes-BASH/_edit#-checkioweb): Vérifie le code passé en arg. sur checkio puis propose l'ouverture dans navigateur s'il est ok
